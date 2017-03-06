@@ -99,3 +99,14 @@ Output:
 ![grabilla g20104](https://cloud.githubusercontent.com/assets/19876131/23600864/5504bc6c-0251-11e7-85f0-8514a19fc7e2.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Egg%20Dropping%20Puzzle.cs)
+
+##10. Weighted Job Scheduling
+
+[Problem statement](http://www.geeksforgeeks.org/weighted-job-scheduling/)
+![grabilla em7212](https://cloud.githubusercontent.com/assets/19876131/23600980/e3366594-0251-11e7-9d80-79257b970118.png)
+
+Output:
+
+![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23600988/e95bdaa8-0251-11e7-969e-724a6d3da62d.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Weighted%20Job%20Scheduling.cs)
