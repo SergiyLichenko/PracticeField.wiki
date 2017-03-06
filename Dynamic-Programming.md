@@ -165,3 +165,14 @@ Output:
 ![grabilla em1996](https://cloud.githubusercontent.com/assets/19876131/23607826/1a5d5416-026f-11e7-9151-984c4e111c9a.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Increasing%20Subsequence.cs)
+
+##16. Longest Palindromic Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-12-longest-palindromic-subsequence/)
+![grabilla g10548](https://cloud.githubusercontent.com/assets/19876131/23607935/960cac7e-026f-11e7-8ad7-afd71f3ce1cb.png)
+
+Output:
+
+![grabilla em8980](https://cloud.githubusercontent.com/assets/19876131/23607942/9b869444-026f-11e7-81b0-a87a0cd1718d.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Palindromic%20Subsequence.cs)
