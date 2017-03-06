@@ -59,10 +59,10 @@ Output:
 ##6. Total Number of Possible Binary Search Trees With n Keys
 
 [Problem statement](http://www.geeksforgeeks.org/g-fact-18/)
-![grabilla g16292](https://cloud.githubusercontent.com/assets/19876131/23600057/56f1cf5a-024d-11e7-9938-6a447ae700a7.png)
+![grabilla g14032](https://cloud.githubusercontent.com/assets/19876131/23600313/bc0bcd04-024e-11e7-921c-2e793758e7fd.png)
 
 Output:
 
-![grabilla em7188](https://cloud.githubusercontent.com/assets/19876131/23599681/2c39a26c-024b-11e7-8759-df26416d8a3b.png)
+![grabilla g12748](https://cloud.githubusercontent.com/assets/19876131/23600323/c87e4d96-024e-11e7-83e9-b5c40c6c48aa.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Search%20Trees%20With%20n%20Keys.cs)
