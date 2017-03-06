@@ -103,7 +103,7 @@ Output:
 ##10. Weighted Job Scheduling
 
 [Problem statement](http://www.geeksforgeeks.org/weighted-job-scheduling/)
-![grabilla em7212](https://cloud.githubusercontent.com/assets/19876131/23600980/e3366594-0251-11e7-9d80-79257b970118.png)
+![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23601063/4293c4e6-0252-11e7-8af7-fcc8e4875f68.png)
 
 Output:
 
