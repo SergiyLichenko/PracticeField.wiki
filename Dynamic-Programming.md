@@ -110,3 +110,14 @@ Output:
 ![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23601080/54300dfe-0252-11e7-9871-f8d1c826843f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Weighted%20Job%20Scheduling.cs)
+
+##11. Kadane's Algorithm - Largest Sum Contiguous Subarray
+
+[Problem statement](http://www.geeksforgeeks.org/largest-sum-contiguous-subarray/)
+![grabilla ya8044](https://cloud.githubusercontent.com/assets/19876131/23606805/fb722094-026a-11e7-9c24-a473407275cd.png)
+
+Output:
+
+![grabilla g11612](https://cloud.githubusercontent.com/assets/19876131/23606816/02e29e58-026b-11e7-9b75-6f752ed72c2f.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Kadane's%20Algorithm%20-%20Largest%20Sum%20Contiguous%20Subarray.cs)
