@@ -294,6 +294,6 @@ Output:
 
 Output:
 
-![grabilla em2728](https://cloud.githubusercontent.com/assets/19876131/23623370/7898356a-02aa-11e7-8a2e-7ee447bcdd5a.png)
+![grabilla em2728](https://cloud.githubusercontent.com/assets/19876131/23623524/0515a39c-02ab-11e7-87fa-10c33785a95f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Binary%20Search%20Tree.cs)
