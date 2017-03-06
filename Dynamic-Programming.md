@@ -210,7 +210,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Square%20Submatrix%20With%20All%201s.cs)
 
-##19. Minimum Edit Distance
+##20. Minimum Edit Distance
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
 ![grabilla g18600](https://cloud.githubusercontent.com/assets/19876131/23608455/188ec982-0272-11e7-8066-33c1bca90b67.png)
@@ -220,3 +220,14 @@ Output:
 ![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608526/7570932e-0272-11e7-8571-387673cc2cbf.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Minimum%20Edit%20Distance.cs)
+
+##21. Min Edit Distance
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
+![grabilla g18600](https://cloud.githubusercontent.com/assets/19876131/23608455/188ec982-0272-11e7-8066-33c1bca90b67.png)
+
+Output:
+
+![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608526/7570932e-0272-11e7-8571-387673cc2cbf.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Edit%20Distance.cs)
