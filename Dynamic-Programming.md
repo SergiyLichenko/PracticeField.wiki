@@ -275,3 +275,14 @@ Output:
 ![grabilla ya9080](https://cloud.githubusercontent.com/assets/19876131/23623010/86252bbc-02a9-11e7-90bc-e52240238530.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Subset%20Sum%20Problem.cs)
+
+##26. Palindrome Partitioning
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-17-palindrome-partitioning/)
+![grabilla h11968](https://cloud.githubusercontent.com/assets/19876131/23623235/f9756d20-02a9-11e7-86ea-2a47b4e9f723.png)
+
+Output:
+
+![grabilla em3460](https://cloud.githubusercontent.com/assets/19876131/23623240/010d88ce-02aa-11e7-8041-29db6ba6a3cf.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Palindrome%20Partitioning.cs)
