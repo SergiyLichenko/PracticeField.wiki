@@ -338,6 +338,6 @@ Output:
 
 Output:
 
-![grabilla p15080](https://cloud.githubusercontent.com/assets/19876131/23624174/8129b430-02ad-11e7-9f57-9646bc352e68.png)
+![grabilla p15080](https://cloud.githubusercontent.com/assets/19876131/23624235/c0a3b8b8-02ad-11e7-94ee-2fad9158fb49.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Wild%20Card%20Pattern%20Match.cs)
