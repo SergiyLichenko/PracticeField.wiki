@@ -286,3 +286,14 @@ Output:
 ![grabilla em3460](https://cloud.githubusercontent.com/assets/19876131/23623240/010d88ce-02aa-11e7-8041-29db6ba6a3cf.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Palindrome%20Partitioning.cs)
+
+##27. Optimal Binary Search Tree
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-24-optimal-binary-search-tree/)
+![grabilla h17516](https://cloud.githubusercontent.com/assets/19876131/23623364/71280fee-02aa-11e7-8403-d0ed26b809a6.png)
+
+Output:
+
+![grabilla em2728](https://cloud.githubusercontent.com/assets/19876131/23623370/7898356a-02aa-11e7-8a2e-7ee447bcdd5a.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Binary%20Search%20Tree.cs)
