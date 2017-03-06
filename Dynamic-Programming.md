@@ -43,7 +43,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n%5E2)%20space%20solution).cs)
 
-##4. Min Number of Coins to Make a Given Value 
+##5. Min Number of Coins to Make a Given Value 
 O(n^2) space solution
 
 [Problem statement](http://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/)
