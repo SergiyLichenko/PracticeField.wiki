@@ -20,4 +20,14 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Bursting%20Ballons%20to%20Maximize%20Value.cs)
 
+##3. Coin Change (Number of Ways)
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-7-coin-change/)
+![grabilla em6652](https://cloud.githubusercontent.com/assets/19876131/23599507/3a74e90a-024a-11e7-8760-4462e9a1fc44.png)
+
+Output:
+
+![grabilla em1692](https://cloud.githubusercontent.com/assets/19876131/23599518/433c03d4-024a-11e7-8961-bffc65957f41.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Coin%20Change%20(Number%20of%20Ways).cs)
 
