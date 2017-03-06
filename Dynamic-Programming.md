@@ -121,3 +121,14 @@ Output:
 ![grabilla g11612](https://cloud.githubusercontent.com/assets/19876131/23606816/02e29e58-026b-11e7-9b75-6f752ed72c2f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Kadane's%20Algorithm%20-%20Largest%20Sum%20Contiguous%20Subarray.cs)
+
+##11. Largest Rectangular Area In a Historgram
+
+[Problem statement](http://www.geeksforgeeks.org/largest-rectangle-under-histogram/)
+![grabilla nly360](https://cloud.githubusercontent.com/assets/19876131/23606982/c9e064e0-026b-11e7-9f06-096433321774.png)
+
+Output:
+
+![grabilla g17160](https://cloud.githubusercontent.com/assets/19876131/23606999/d2b9a5d6-026b-11e7-9f89-18df5b7a191b.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Largest%20Rectangular%20Area%20in%20a%20Histogram.cs)
