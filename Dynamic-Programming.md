@@ -198,3 +198,14 @@ Output:
 ![grabilla g11404](https://cloud.githubusercontent.com/assets/19876131/23608166/c2b9be6e-0270-11e7-813a-28feeec88488.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Profit%20Buy-Sell%20With%20K%20Transactions.cs)
+
+##19. Max Size Square Submatrix With All 1s
+
+[Problem statement](http://www.geeksforgeeks.org/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/)
+![grabilla g14416](https://cloud.githubusercontent.com/assets/19876131/23608316/7fbfb9dc-0271-11e7-9e71-ee9a87c09883.png)
+
+Output:
+
+![grabilla em9448](https://cloud.githubusercontent.com/assets/19876131/23608321/84efa12e-0271-11e7-9d5a-7b1c680f3365.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Square%20Submatrix%20With%20All%201s.cs)
