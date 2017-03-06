@@ -7,6 +7,6 @@ Output:
 
 ![grabilla h15384](https://cloud.githubusercontent.com/assets/19876131/23599045/2c1bd1fa-0247-11e7-9c23-8af7cf48aab9.png)
 
-\[Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
+[Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
 
 
