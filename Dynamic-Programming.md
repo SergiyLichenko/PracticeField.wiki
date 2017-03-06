@@ -308,3 +308,14 @@ Output:
 ![grabilla g12304](https://cloud.githubusercontent.com/assets/19876131/23623677/933b77fa-02ab-11e7-93d7-08b51ad927e5.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Rectangle%20in%20a%202-D%20Matrix.cs)
+
+##29. Max Sum for Not Adjacent Elements
+
+[Problem statement](http://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/)
+![grabilla em5572](https://cloud.githubusercontent.com/assets/19876131/23623876/5a1a227c-02ac-11e7-8dce-1da873eb4875.png)
+
+Output:
+
+![grabilla g10764](https://cloud.githubusercontent.com/assets/19876131/23623882/6032f030-02ac-11e7-84f1-fa1f37942fdf.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20for%20Not%20Adjacent%20Elements.cs)
