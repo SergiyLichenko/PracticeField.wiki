@@ -88,3 +88,14 @@ Output:
 ![grabilla em8432](https://cloud.githubusercontent.com/assets/19876131/23600688/7b845fec-0250-11e7-8071-e7f1ce89781e.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Cutting%20a%20Rod%20Problem.cs)
+
+##9. Egg Dropping Puzzle
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-11-egg-dropping-puzzle/)
+![grabilla g10380](https://cloud.githubusercontent.com/assets/19876131/23600857/4c31a8c0-0251-11e7-85a0-2190d738146a.png)
+
+Output:
+
+![grabilla g20104](https://cloud.githubusercontent.com/assets/19876131/23600864/5504bc6c-0251-11e7-85f0-8514a19fc7e2.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Egg%20Dropping%20Puzzle.cs)
