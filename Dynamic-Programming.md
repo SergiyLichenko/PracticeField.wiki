@@ -330,3 +330,14 @@ Output:
 ![grabilla em9292](https://cloud.githubusercontent.com/assets/19876131/23624067/0ef6e950-02ad-11e7-8160-de412e0956a3.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Wrap%20Problem.cs)
+
+##31. Wild Card Pattern Match
+
+[Problem statement](http://www.geeksforgeeks.org/wildcard-pattern-matching/)
+![grabilla p12244](https://cloud.githubusercontent.com/assets/19876131/23624167/7b0adcc8-02ad-11e7-9649-fa913b9c4708.png)
+
+Output:
+
+![grabilla p15080](https://cloud.githubusercontent.com/assets/19876131/23624174/8129b430-02ad-11e7-9f57-9646bc352e68.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Wild%20Card%20Pattern%20Match.cs)
