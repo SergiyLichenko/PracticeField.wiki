@@ -9,4 +9,15 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
 
+##2. Bursting Ballons to Maximize Value
+
+[Problem statement:](https://leetcode.com/problems/burst-balloons/?tab=Description)
+![grabilla h12352](https://cloud.githubusercontent.com/assets/19876131/23599366/45bc6d16-0249-11e7-9b2b-658b90017157.png)
+
+Output:
+
+![grabilla g12920](https://cloud.githubusercontent.com/assets/19876131/23599387/66923e44-0249-11e7-8c7b-f956187121e9.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Bursting%20Ballons%20to%20Maximize%20Value.cs)
+
 
