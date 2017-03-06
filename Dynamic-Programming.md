@@ -154,3 +154,14 @@ Output:
 ![grabilla em5260](https://cloud.githubusercontent.com/assets/19876131/23607635/496c73f0-026e-11e7-9c3a-f36019912150.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
+
+##15. Longest Increasing Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-3-longest-increasing-subsequence/)
+![grabilla g10396](https://cloud.githubusercontent.com/assets/19876131/23607775/e1f9dc2a-026e-11e7-9dcc-bcb3d079dcfc.png)
+
+Output:
+
+![grabilla em1996](https://cloud.githubusercontent.com/assets/19876131/23607789/edab0c7e-026e-11e7-89ca-f177174ee18a.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Increasing%20Subsequence.cs)
