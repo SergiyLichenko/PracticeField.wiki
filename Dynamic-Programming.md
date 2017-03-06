@@ -331,7 +331,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Wrap%20Problem.cs)
 
-##31. Wild Card Pattern Match
+##31. Wild Card Pattern Matching
 
 [Problem statement](http://www.geeksforgeeks.org/wildcard-pattern-matching/)
 ![grabilla p12244](https://cloud.githubusercontent.com/assets/19876131/23624167/7b0adcc8-02ad-11e7-9649-fa913b9c4708.png)
@@ -341,3 +341,14 @@ Output:
 ![grabilla p15080](https://cloud.githubusercontent.com/assets/19876131/23624235/c0a3b8b8-02ad-11e7-94ee-2fad9158fb49.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Wild%20Card%20Pattern%20Matching.cs)
+
+##31. Word Break Problem
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-32-word-break-problem/)
+![grabilla g12768](https://cloud.githubusercontent.com/assets/19876131/23624384/2c1d8b3c-02ae-11e7-9ac0-92fc29d44d5c.png)
+
+Output:
+
+![grabilla ya7668](https://cloud.githubusercontent.com/assets/19876131/23624393/31ee8d2c-02ae-11e7-97ef-ab06591c17fe.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Word%20Break%20Problem.cs)
