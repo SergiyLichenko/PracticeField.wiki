@@ -55,3 +55,15 @@ Output:
 ![grabilla em7188](https://cloud.githubusercontent.com/assets/19876131/23599681/2c39a26c-024b-11e7-8759-df26416d8a3b.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n%5E2)%20space%20solution).cs)
+
+##5. Min Number of Coins to Make a Given Value 
+O(n^2) space solution
+
+[Problem statement](http://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/)
+![grabilla em3260](https://cloud.githubusercontent.com/assets/19876131/23599670/22bb4d30-024b-11e7-9b4d-4de1ca303a2c.png)
+
+Output:
+
+![grabilla em7188](https://cloud.githubusercontent.com/assets/19876131/23599681/2c39a26c-024b-11e7-8759-df26416d8a3b.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n%5E2)%20space%20solution).cs)
