@@ -362,4 +362,4 @@ Output:
 
 ![grabilla p15060](https://cloud.githubusercontent.com/assets/19876131/23624645/204d264a-02af-11e7-87e6-80a14dc9c26f.png)
 
-[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Jumps.cs)
+[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Jumps%20to%20Reach%20the%20End.cs)
