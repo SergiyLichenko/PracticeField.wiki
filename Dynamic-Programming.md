@@ -210,18 +210,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Square%20Submatrix%20With%20All%201s.cs)
 
-##20. Minimum Edit Distance
-
-[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
-![grabilla g18600](https://cloud.githubusercontent.com/assets/19876131/23608455/188ec982-0272-11e7-8066-33c1bca90b67.png)
-
-Output:
-
-![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608526/7570932e-0272-11e7-8571-387673cc2cbf.png)
-
-[Click here to view code](../blob/master/src/DynamicProgramming/Minimum%20Edit%20Distance.cs)
-
-##21. Min Edit Distance
+##20. Min Edit Distance
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
 ![grabilla g18600](https://cloud.githubusercontent.com/assets/19876131/23608455/188ec982-0272-11e7-8066-33c1bca90b67.png)
@@ -231,3 +220,14 @@ Output:
 ![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608526/7570932e-0272-11e7-8571-387673cc2cbf.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Edit%20Distance.cs)
+
+##21. Min Cost Path
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-6-min-cost-path/)
+![grabilla ya8924](https://cloud.githubusercontent.com/assets/19876131/23608615/dc1432a2-0272-11e7-957c-035c39b3dd4b.png)
+
+Output:
+
+![grabilla g11448](https://cloud.githubusercontent.com/assets/19876131/23608621/e2e21c7a-0272-11e7-9b65-ea1b7ff8a015.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Cost%20Path.cs)
