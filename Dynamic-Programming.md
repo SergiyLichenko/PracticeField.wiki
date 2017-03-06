@@ -319,3 +319,14 @@ Output:
 ![grabilla g10764](https://cloud.githubusercontent.com/assets/19876131/23623882/6032f030-02ac-11e7-84f1-fa1f37942fdf.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20for%20Not%20Adjacent%20Elements.cs)
+
+##30. Word Wrap Problem
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-18-word-wrap/)
+![grabilla g10904](https://cloud.githubusercontent.com/assets/19876131/23624059/082d49ca-02ad-11e7-874e-7ae19a35a185.png)
+
+Output:
+
+![grabilla em9292](https://cloud.githubusercontent.com/assets/19876131/23624067/0ef6e950-02ad-11e7-8160-de412e0956a3.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Word%20Wrap%20Problem.cs)
