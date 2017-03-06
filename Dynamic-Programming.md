@@ -9,7 +9,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
 
-##2. Bursting Ballons to Maximize Value
+##2. Bursting Balloons to Maximize Value
 
 [Problem statement](https://leetcode.com/problems/burst-balloons/?tab=Description)
 ![grabilla h12352](https://cloud.githubusercontent.com/assets/19876131/23599366/45bc6d16-0249-11e7-9b2b-658b90017157.png)
