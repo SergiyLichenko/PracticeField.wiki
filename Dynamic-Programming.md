@@ -297,3 +297,14 @@ Output:
 ![grabilla em2728](https://cloud.githubusercontent.com/assets/19876131/23623524/0515a39c-02ab-11e7-87fa-10c33785a95f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Binary%20Search%20Tree.cs)
+
+##28. Max Sum Rectangle in a 2-D Matrix
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-27-max-sum-rectangle-in-a-2d-matrix/)
+![grabilla g10368](https://cloud.githubusercontent.com/assets/19876131/23623670/8cfdf598-02ab-11e7-8d30-9ce01b12fc0e.png)
+
+Output:
+
+![grabilla g12304](https://cloud.githubusercontent.com/assets/19876131/23623677/933b77fa-02ab-11e7-93d7-08b51ad927e5.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Rectangle%20in%20a%202-D%20Matrix.cs)
