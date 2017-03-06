@@ -1,4 +1,4 @@
-1. 0-1 Knapsack Problem
+##1. 0-1 Knapsack Problem
 
    [Problem statement:](http://www.geeksforgeeks.org/dynamic-programming-set-10-0-1-knapsack-problem/)
 ![grabilla g16892](https://cloud.githubusercontent.com/assets/19876131/23599028/11f4c9c6-0247-11e7-92c7-36777597e7b5.png)
