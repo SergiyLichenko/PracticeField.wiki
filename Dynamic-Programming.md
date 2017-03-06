@@ -206,6 +206,6 @@ Output:
 
 Output:
 
-![grabilla em9448](https://cloud.githubusercontent.com/assets/19876131/23608321/84efa12e-0271-11e7-9d5a-7b1c680f3365.png)
+![grabilla em9448](https://cloud.githubusercontent.com/assets/19876131/23608411/dd31a3d2-0271-11e7-9486-ef6f7111ddd3.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Square%20Submatrix%20With%20All%201s.cs)
