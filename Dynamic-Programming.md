@@ -143,3 +143,14 @@ Output:
 ![grabilla g13852](https://cloud.githubusercontent.com/assets/19876131/23607222/b781f0d8-026c-11e7-926f-4abbc879545d.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Substring.cs)
+
+##14. Longest Bitonic Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
+![grabilla g10500](https://cloud.githubusercontent.com/assets/19876131/23607628/42a5e678-026e-11e7-9258-71bb65dbc6af.png)
+
+Output:
+
+![grabilla em5260](https://cloud.githubusercontent.com/assets/19876131/23607635/496c73f0-026e-11e7-9c3a-f36019912150.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
