@@ -342,7 +342,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Wild%20Card%20Pattern%20Matching.cs)
 
-##31. Word Break Problem
+##32. Word Break Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-32-word-break-problem/)
 ![grabilla g12768](https://cloud.githubusercontent.com/assets/19876131/23624384/2c1d8b3c-02ae-11e7-9ac0-92fc29d44d5c.png)
@@ -353,7 +353,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Break%20Problem.cs)
 
-##32. Min Number of Jumps to Reach the End
+##33. Min Number of Jumps to Reach the End
 
 [Problem statement](https://leetcode.com/problems/jump-game-ii/?tab=Description)
 ![grabilla p13448](https://cloud.githubusercontent.com/assets/19876131/23624528/aa1d3c76-02ae-11e7-9133-fd57e5865d30.png)
