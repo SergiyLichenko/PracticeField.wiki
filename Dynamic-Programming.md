@@ -70,7 +70,7 @@ Output:
 ##7. Count Number of Ways to Reach the N'th Stair
 
 [Problem statement](http://www.geeksforgeeks.org/count-ways-reach-nth-stair/)
-![grabilla h13772](https://cloud.githubusercontent.com/assets/19876131/23600546/c3cb3f2e-024f-11e7-8ffe-eabb660db895.png)
+![grabilla g15220](https://cloud.githubusercontent.com/assets/19876131/23600628/255339f4-0250-11e7-94d2-0f89e25140d2.png)
 
 Output:
 
