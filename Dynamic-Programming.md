@@ -103,10 +103,10 @@ Output:
 ##10. Weighted Job Scheduling
 
 [Problem statement](http://www.geeksforgeeks.org/weighted-job-scheduling/)
-![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23601063/4293c4e6-0252-11e7-8af7-fcc8e4875f68.png)
+![grabilla em7212](https://cloud.githubusercontent.com/assets/19876131/23601092/60ace250-0252-11e7-9ab3-56118ae96633.png)
 
 Output:
 
-![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23600988/e95bdaa8-0251-11e7-969e-724a6d3da62d.png)
+![grabilla g14052](https://cloud.githubusercontent.com/assets/19876131/23601080/54300dfe-0252-11e7-9871-f8d1c826843f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Weighted%20Job%20Scheduling.cs)
