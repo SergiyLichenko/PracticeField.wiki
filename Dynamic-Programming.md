@@ -217,6 +217,6 @@ Output:
 
 Output:
 
-![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608464/21dd0dbe-0272-11e7-9f7a-650cbfb98835.png)
+![grabilla g12816](https://cloud.githubusercontent.com/assets/19876131/23608526/7570932e-0272-11e7-8571-387673cc2cbf.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Minimum%20Edit%20Distance.cs)
