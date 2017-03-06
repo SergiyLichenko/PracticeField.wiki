@@ -253,3 +253,14 @@ Output:
 ![grabilla g14540](https://cloud.githubusercontent.com/assets/19876131/23609000/9b55d908-0274-11e7-972b-917958cf54dd.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Strategy%20for%20a%20Game.cs)
+
+##24. Box Stacking Problem
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-21-box-stacking-problem/)
+![grabilla p15272](https://cloud.githubusercontent.com/assets/19876131/23622833/d5900678-02a8-11e7-8ba3-1caa32a9de4b.png)
+
+Output:
+
+![grabilla hp9568](https://cloud.githubusercontent.com/assets/19876131/23622840/dc8ca0b2-02a8-11e7-8de6-b4e84e30bf94.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Box%20Stacking%20Problem.cs)
