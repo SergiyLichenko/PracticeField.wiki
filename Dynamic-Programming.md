@@ -242,3 +242,14 @@ Output:
 ![grabilla g11808](https://cloud.githubusercontent.com/assets/19876131/23608801/c0b14422-0273-11e7-8f08-d57e458afe31.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/String%20Interleaving%20Problem.cs)
+
+##23. Optimal Strategy for a Game
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-31-optimal-strategy-for-a-game/)
+![grabilla em6816](https://cloud.githubusercontent.com/assets/19876131/23608994/960d7cf8-0274-11e7-9591-b022af9abd19.png)
+
+Output:
+
+![grabilla g14540](https://cloud.githubusercontent.com/assets/19876131/23609000/9b55d908-0274-11e7-972b-917958cf54dd.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Strategy%20for%20a%20Game.cs)
