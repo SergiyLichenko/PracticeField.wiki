@@ -122,7 +122,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Kadane's%20Algorithm%20-%20Largest%20Sum%20Contiguous%20Subarray.cs)
 
-##11. Largest Rectangular Area In a Historgram
+##12. Largest Rectangular Area In a Historgram
 
 [Problem statement](http://www.geeksforgeeks.org/largest-rectangle-under-histogram/)
 ![grabilla nly360](https://cloud.githubusercontent.com/assets/19876131/23606982/c9e064e0-026b-11e7-9f06-096433321774.png)
@@ -132,3 +132,14 @@ Output:
 ![grabilla g17160](https://cloud.githubusercontent.com/assets/19876131/23606999/d2b9a5d6-026b-11e7-9f89-18df5b7a191b.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Largest%20Rectangular%20Area%20in%20a%20Histogram.cs)
+
+##13. Longest Common Substring
+
+[Problem statement](http://www.geeksforgeeks.org/longest-common-substring/)
+![grabilla g12636](https://cloud.githubusercontent.com/assets/19876131/23607215/b0319b26-026c-11e7-91b9-e2f6caafef07.png)
+
+Output:
+
+![grabilla g13852](https://cloud.githubusercontent.com/assets/19876131/23607222/b781f0d8-026c-11e7-926f-4abbc879545d.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Substring.cs)
