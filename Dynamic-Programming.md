@@ -176,3 +176,14 @@ Output:
 ![grabilla em8980](https://cloud.githubusercontent.com/assets/19876131/23607942/9b869444-026f-11e7-81b0-a87a0cd1718d.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Palindromic%20Subsequence.cs)
+
+##17. Matrix Chain Multiplication
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-8-matrix-chain-multiplication/)
+![grabilla g15436](https://cloud.githubusercontent.com/assets/19876131/23608051/2287862e-0270-11e7-8a9f-084144b2058c.png)
+
+Output:
+
+![grabilla ya7120](https://cloud.githubusercontent.com/assets/19876131/23608056/28349daa-0270-11e7-8685-69e503b68e46.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Matrix%20Chain%20Multiplication.cs)
