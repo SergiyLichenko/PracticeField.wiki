@@ -65,4 +65,4 @@ Output:
 
 ![grabilla g12748](https://cloud.githubusercontent.com/assets/19876131/23600323/c87e4d96-024e-11e7-83e9-b5c40c6c48aa.png)
 
-[Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Search%20Trees%20With%20n%20Keys.cs)
+[Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Search%20Trees%20With%20N%20Keys)
