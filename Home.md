@@ -5,4 +5,4 @@
   3. [Binary Search Tree](#array)
   4. [Tree](#tree)
   5. [Recursion](#recursion)
-  6. [Dynamic Programming](../dynamic-programming)
+  6. [Dynamic Programming](../wiki/dynamic-programming)
