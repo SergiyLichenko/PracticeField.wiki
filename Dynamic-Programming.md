@@ -66,3 +66,14 @@ Output:
 ![grabilla g12748](https://cloud.githubusercontent.com/assets/19876131/23600323/c87e4d96-024e-11e7-83e9-b5c40c6c48aa.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Search%20Trees%20With%20N%20Keys)
+
+##7. Count Number of Ways to Reach the N'th Stair
+
+[Problem statement](http://www.geeksforgeeks.org/count-ways-reach-nth-stair/)
+![grabilla h13772](https://cloud.githubusercontent.com/assets/19876131/23600546/c3cb3f2e-024f-11e7-8ffe-eabb660db895.png)
+
+Output:
+
+![grabilla g17468](https://cloud.githubusercontent.com/assets/19876131/23600553/ca7ae04a-024f-11e7-87ee-45c19a0c83be.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Count%20Number%20of%20Ways%20to%20Reach%20the%20N'th%20Stair.cs)
