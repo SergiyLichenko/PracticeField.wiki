@@ -77,3 +77,14 @@ Output:
 ![grabilla g17468](https://cloud.githubusercontent.com/assets/19876131/23600553/ca7ae04a-024f-11e7-87ee-45c19a0c83be.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Count%20Number%20of%20Ways%20to%20Reach%20the%20N'th%20Stair.cs)
+
+##8. Cutting a Rod Problem
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-13-cutting-a-rod/)
+![grabilla g16480](https://cloud.githubusercontent.com/assets/19876131/23600683/725c16b2-0250-11e7-9ae2-5402de72ba95.png)
+
+Output:
+
+![grabilla em8432](https://cloud.githubusercontent.com/assets/19876131/23600688/7b845fec-0250-11e7-8071-e7f1ce89781e.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Cutting%20a%20Rod%20Problem.cs)
