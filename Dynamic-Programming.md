@@ -231,3 +231,14 @@ Output:
 ![grabilla g11448](https://cloud.githubusercontent.com/assets/19876131/23608621/e2e21c7a-0272-11e7-9b65-ea1b7ff8a015.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Cost%20Path.cs)
+
+##22. String Interleaving Problem
+
+[Problem statement](http://www.geeksforgeeks.org/check-whether-a-given-string-is-an-interleaving-of-two-other-given-strings-set-2/)
+![grabilla g14824](https://cloud.githubusercontent.com/assets/19876131/23608796/b7980510-0273-11e7-99dc-0c3dede9bd93.png)
+
+Output:
+
+![grabilla g11808](https://cloud.githubusercontent.com/assets/19876131/23608801/c0b14422-0273-11e7-8f08-d57e458afe31.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/String%20Interleaving%20Problem.cs)
