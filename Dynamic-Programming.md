@@ -301,7 +301,7 @@ Output:
 ##28. Max Sum Rectangle in a 2-D Matrix
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-27-max-sum-rectangle-in-a-2d-matrix/)
-![grabilla g10368](https://cloud.githubusercontent.com/assets/19876131/23623670/8cfdf598-02ab-11e7-8d30-9ce01b12fc0e.png)
+![grabilla g10368](https://cloud.githubusercontent.com/assets/19876131/23623769/ea622678-02ab-11e7-92ae-965315241249.png)
 
 Output:
 
