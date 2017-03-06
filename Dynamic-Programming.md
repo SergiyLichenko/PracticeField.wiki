@@ -261,6 +261,17 @@ Output:
 
 Output:
 
-![grabilla hp9568](https://cloud.githubusercontent.com/assets/19876131/23622840/dc8ca0b2-02a8-11e7-8de6-b4e84e30bf94.png)
+![grabilla hp9568](https://cloud.githubusercontent.com/assets/19876131/23622948/498a5a42-02a9-11e7-8376-4f6a6968aab4.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Box%20Stacking%20Problem.cs)
+
+##25. Subset Sum Problem
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-subset-sum-problem/)
+![grabilla g11480](https://cloud.githubusercontent.com/assets/19876131/23623002/8096e71c-02a9-11e7-8685-c10c925936a6.png)
+
+Output:
+
+![grabilla ya9080](https://cloud.githubusercontent.com/assets/19876131/23623010/86252bbc-02a9-11e7-90bc-e52240238530.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Subset%20Sum%20Problem.cs)
