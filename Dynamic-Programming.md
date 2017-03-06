@@ -162,6 +162,6 @@ Output:
 
 Output:
 
-![grabilla em1996](https://cloud.githubusercontent.com/assets/19876131/23607789/edab0c7e-026e-11e7-89ca-f177174ee18a.png)
+![grabilla em1996](https://cloud.githubusercontent.com/assets/19876131/23607826/1a5d5416-026f-11e7-9151-984c4e111c9a.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Increasing%20Subsequence.cs)
