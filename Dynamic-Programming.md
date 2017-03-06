@@ -56,7 +56,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n%5E2)%20space%20solution).cs)
 
-##6. Total Number of Possible Binary Search Trees With n Keys
+##6. Total Number of Possible Binary Search Trees With N Keys
 
 [Problem statement](http://www.geeksforgeeks.org/g-fact-18/)
 ![grabilla g14032](https://cloud.githubusercontent.com/assets/19876131/23600313/bc0bcd04-024e-11e7-921c-2e793758e7fd.png)
