@@ -29,5 +29,5 @@ Output:
 
 ![grabilla em1692](https://cloud.githubusercontent.com/assets/19876131/23599518/433c03d4-024a-11e7-8961-bffc65957f41.png)
 
-[Click here to view code](../blob/master/src/DynamicProgramming/Coin%20Change%20(Number%20of%20Ways).cs)
+[Click here to view code](../blob/master/src/DynamicProgramming/Coin%20Change%20(count%20number%20of%20ways).cs)
 
