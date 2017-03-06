@@ -352,3 +352,14 @@ Output:
 ![grabilla ya7668](https://cloud.githubusercontent.com/assets/19876131/23624393/31ee8d2c-02ae-11e7-97ef-ab06591c17fe.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Break%20Problem.cs)
+
+##32. Min Number of Jumps
+
+[Problem statement](https://leetcode.com/problems/jump-game/?tab=Description)
+![grabilla p13448](https://cloud.githubusercontent.com/assets/19876131/23624528/aa1d3c76-02ae-11e7-9133-fd57e5865d30.png)
+
+Output:
+
+![grabilla p15060](https://cloud.githubusercontent.com/assets/19876131/23624539/b0b62e1c-02ae-11e7-92d9-ed9fb8c25f4d.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Jumps.cs)
