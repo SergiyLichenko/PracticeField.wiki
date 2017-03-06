@@ -187,3 +187,14 @@ Output:
 ![grabilla ya7120](https://cloud.githubusercontent.com/assets/19876131/23608056/28349daa-0270-11e7-8685-69e503b68e46.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Matrix%20Chain%20Multiplication.cs)
+
+##18. Max Profit Buy/Sell With K Transactions
+
+[Problem statement](http://www.geeksforgeeks.org/maximum-profit-by-buying-and-selling-a-share-at-most-k-times/)
+![grabilla g13516](https://cloud.githubusercontent.com/assets/19876131/23608162/bd7e730e-0270-11e7-96a4-93a67ffb71c7.png)
+
+Output:
+
+![grabilla g11404](https://cloud.githubusercontent.com/assets/19876131/23608166/c2b9be6e-0270-11e7-813a-28feeec88488.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Profit%20Buy-Sell%20With%20K%20Transactions.cs)
