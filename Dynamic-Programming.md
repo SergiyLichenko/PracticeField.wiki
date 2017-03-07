@@ -418,3 +418,14 @@ Output:
 ![grabilla g10784](https://cloud.githubusercontent.com/assets/19876131/23644644/f4938c94-0310-11e7-89b4-8e1e2c023018.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20With%20All%201s.cs)
+
+##39. Total Number of Ways
+
+[Problem statement](http://algorithms.tutorialhorizon.com/dynamic-programming-count-all-paths-from-top-left-to-bottom-right-of-a-mxn-matrix/)
+![grabilla g11412](https://cloud.githubusercontent.com/assets/19876131/23644897/30272c60-0312-11e7-8655-aee3104cacea.png)
+
+Output:
+
+![grabilla em9320](https://cloud.githubusercontent.com/assets/19876131/23644898/356a1ca0-0312-11e7-8262-b347777612c6.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Ways.cs)
