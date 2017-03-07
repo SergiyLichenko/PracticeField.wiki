@@ -443,7 +443,7 @@ Output:
 
 ##41. Range Sum Query in 2D Matrix in O(1) Time
 
-[Problem statement](Range Sum Query 2D)
+[Problem statement](https://leetcode.com/problems/range-sum-query-2d-immutable/?tab=Description)
 ![grabilla g15312](https://cloud.githubusercontent.com/assets/19876131/23645384/71574088-0314-11e7-96f1-a902bcb4a62d.png)
 
 Output:
