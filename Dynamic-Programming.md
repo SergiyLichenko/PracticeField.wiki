@@ -407,3 +407,14 @@ Output:
 ![grabilla g16404](https://cloud.githubusercontent.com/assets/19876131/23644133/4ca65f36-030e-11e7-9a2d-89beb5ccfdfa.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Subsequence.cs)
+
+##38. Max Size Subsquare Matrix With All 1s
+
+[Problem statement](http://www.geeksforgeeks.org/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/)
+![grabilla em9500](https://cloud.githubusercontent.com/assets/19876131/23644638/ed7b3524-0310-11e7-95e3-c0e349870c3a.png)
+
+Output:
+
+![grabilla g10784](https://cloud.githubusercontent.com/assets/19876131/23644644/f4938c94-0310-11e7-89b4-8e1e2c023018.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20With%20All%201s.cs)
