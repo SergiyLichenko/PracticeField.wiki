@@ -396,3 +396,14 @@ Output:
 ![grabilla nly636](https://cloud.githubusercontent.com/assets/19876131/23643929/74c153c8-030d-11e7-96b3-5147d5c9b2a6.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
+
+##37. Longest Common Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-4-longest-common-subsequence/)
+![grabilla h12564](https://cloud.githubusercontent.com/assets/19876131/23644128/467b59ae-030e-11e7-82b7-65e1276b467a.png)
+
+Output:
+
+![grabilla g16404](https://cloud.githubusercontent.com/assets/19876131/23644133/4ca65f36-030e-11e7-9a2d-89beb5ccfdfa.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Subsequence.cs)
