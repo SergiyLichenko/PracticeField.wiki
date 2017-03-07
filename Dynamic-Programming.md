@@ -202,7 +202,7 @@ Output:
 ##19. Max Size Rectangle With All 1s
 
 [Problem statement](http://www.geeksforgeeks.org/maximum-size-rectangle-binary-sub-matrix-1s/)
-![grabilla em8536](https://cloud.githubusercontent.com/assets/19876131/23644518/64c95544-0310-11e7-88a8-4c3997cc1a30.png)
+![grabilla em8536](https://cloud.githubusercontent.com/assets/19876131/23644559/8cb896fa-0310-11e7-857c-5666722d48b2.png)
 
 Output:
 
