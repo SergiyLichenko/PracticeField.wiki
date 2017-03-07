@@ -440,3 +440,14 @@ Output:
 ![grabilla nly760](https://cloud.githubusercontent.com/assets/19876131/23645142/4faec952-0313-11e7-80a6-9cb9aec33b4c.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20Surrounded%20by%20'X'.cs)
+
+##41. Range Sum Query in 2D Matrix in O(1) Time
+
+[Problem statement](Range Sum Query 2D)
+![grabilla g15312](https://cloud.githubusercontent.com/assets/19876131/23645384/71574088-0314-11e7-96f1-a902bcb4a62d.png)
+
+Output:
+
+![grabilla g13672](https://cloud.githubusercontent.com/assets/19876131/23645389/766c6800-0314-11e7-9da7-502c2ca83519.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Range%20Sum%20Query%20in%202D%20Matrix%20in%20O(1)%20Time.cs)
