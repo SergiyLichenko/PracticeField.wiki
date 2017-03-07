@@ -374,3 +374,14 @@ Output:
 ![grabilla hp9920](https://cloud.githubusercontent.com/assets/19876131/23643595/71cd7036-030b-11e7-9724-d3eaf71bb3cc.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Increasing%20Subsequence.cs)
+
+##35. Regular Expression Matching
+
+[Problem statement](https://leetcode.com/problems/regular-expression-matching/?tab=Description)
+![grabilla h11408](https://cloud.githubusercontent.com/assets/19876131/23643741/3aa94d54-030c-11e7-99ae-88b391425118.png)
+
+Output:
+
+![grabilla h13376](https://cloud.githubusercontent.com/assets/19876131/23643744/3fa5c332-030c-11e7-9767-6d63050458e3.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Regular%20Expression%20Matching.cs)
