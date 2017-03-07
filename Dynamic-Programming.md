@@ -451,3 +451,14 @@ Output:
 ![grabilla g13672](https://cloud.githubusercontent.com/assets/19876131/23645389/766c6800-0314-11e7-9da7-502c2ca83519.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Range%20Sum%20Query%20in%202D%20Matrix%20in%20O(1)%20Time.cs)
+
+##42. Total Number of Possible Binary Trees for a Given N
+
+[Problem statement](http://quiz.geeksforgeeks.org/enumeration-of-binary-trees/)
+![grabilla g15708](https://cloud.githubusercontent.com/assets/19876131/23645789/796acd1a-0316-11e7-9d6a-5bfdc7f88988.png)
+
+Output:
+
+![grabilla em2516](https://cloud.githubusercontent.com/assets/19876131/23645793/8354cb50-0316-11e7-834b-d1dfabb7f5a4.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Trees%20for%20a%20Given%20N.cs)
