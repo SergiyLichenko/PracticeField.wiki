@@ -199,16 +199,16 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Profit%20Buy-Sell%20With%20K%20Transactions.cs)
 
-##19. Max Size Square Submatrix With All 1s
+##19. Max Size Rectangle With All 1s
 
-[Problem statement](http://www.geeksforgeeks.org/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/)
-![grabilla g14416](https://cloud.githubusercontent.com/assets/19876131/23608316/7fbfb9dc-0271-11e7-9e71-ee9a87c09883.png)
+[Problem statement](http://www.geeksforgeeks.org/maximum-size-rectangle-binary-sub-matrix-1s/)
+![grabilla em8536](https://cloud.githubusercontent.com/assets/19876131/23644518/64c95544-0310-11e7-88a8-4c3997cc1a30.png)
 
 Output:
 
-![grabilla em9448](https://cloud.githubusercontent.com/assets/19876131/23608411/dd31a3d2-0271-11e7-9486-ef6f7111ddd3.png)
+![grabilla g12432](https://cloud.githubusercontent.com/assets/19876131/23644515/5d4fc5a0-0310-11e7-9b2e-7ec5f67d797a.png)
 
-[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Square%20Submatrix%20With%20All%201s.cs)
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Rectangle%20With%20All%201s.cs)
 
 ##20. Min Edit Distance
 
