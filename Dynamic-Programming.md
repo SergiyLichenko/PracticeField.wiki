@@ -363,3 +363,14 @@ Output:
 ![grabilla p15060](https://cloud.githubusercontent.com/assets/19876131/23624645/204d264a-02af-11e7-87e6-80a14dc9c26f.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Jumps%20to%20Reach%20the%20End.cs)
+
+##34. Max Sum Increasing Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-14-maximum-sum-increasing-subsequence/)
+![grabilla p14160](https://cloud.githubusercontent.com/assets/19876131/23643586/68869a66-030b-11e7-9012-adc06951edc2.png)
+
+Output:
+
+![grabilla hp9920](https://cloud.githubusercontent.com/assets/19876131/23643595/71cd7036-030b-11e7-9724-d3eaf71bb3cc.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Increasing%20Subsequence.cs)
