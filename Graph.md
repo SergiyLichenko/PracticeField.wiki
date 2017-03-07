@@ -8,6 +8,7 @@ Graph:
 ![graph](https://cloud.githubusercontent.com/assets/19876131/23653076/ded0c6a6-0333-11e7-939f-381a19726de8.png)
 
 Find shortest path beetween vertex 0 and 4
+
 Output
 
 ![grabilla g13868](https://cloud.githubusercontent.com/assets/19876131/23653297/b57fd5a2-0334-11e7-8ccb-9849c885c747.png)
