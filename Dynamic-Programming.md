@@ -1,3 +1,15 @@
+# Table of Contents
+
+  1. [0-1 Knapsack Problem](#0-1-knapsack-problem)
+  1. [Bursting Balloons to Maximize Value](#bursting-balloons-to-maximize-value)
+  1. [Modules](#modules)
+  1. [Controllers](#controllers)
+  1. [Services](#services)
+  1. [Factories](#factories)
+  1. [Data Services](#data-services)
+  1. [Directives](#directives)
+  1. [Resolving Promises](#resolving-promises)
+
 ##1. 0-1 Knapsack Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-10-0-1-knapsack-problem/)
