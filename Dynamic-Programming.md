@@ -385,3 +385,14 @@ Output:
 ![grabilla h13376](https://cloud.githubusercontent.com/assets/19876131/23643744/3fa5c332-030c-11e7-9767-6d63050458e3.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Regular%20Expression%20Matching.cs)
+
+##36. Longest Bitonic Subsequence
+
+[Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
+![grabilla em6700](https://cloud.githubusercontent.com/assets/19876131/23643925/6ea94c16-030d-11e7-985f-1493e3d25a2b.png)
+
+Output:
+
+![grabilla nly636](https://cloud.githubusercontent.com/assets/19876131/23643929/74c153c8-030d-11e7-96b3-5147d5c9b2a6.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
