@@ -21,7 +21,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
 
-##2. Bursting Balloons to Maximize Value
+##1. Bursting Balloons to Maximize Value
 
 [Problem statement](https://leetcode.com/problems/burst-balloons/?tab=Description)
 ![grabilla h12352](https://cloud.githubusercontent.com/assets/19876131/23599366/45bc6d16-0249-11e7-9b2b-658b90017157.png)
@@ -32,7 +32,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Bursting%20Ballons%20to%20Maximize%20Value.cs)
 
-##3. Coin Change (count number of ways)
+##1. Coin Change (count number of ways)
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-7-coin-change/)
 ![grabilla em6652](https://cloud.githubusercontent.com/assets/19876131/23599507/3a74e90a-024a-11e7-8760-4462e9a1fc44.png)
@@ -43,7 +43,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Coin%20Change%20(count%20number%20of%20ways).cs)
 
-##4. Min Number of Coins to Make a Given Value 
+##1. Min Number of Coins to Make a Given Value 
 O(n) space solution
 
 [Problem statement](http://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/)
