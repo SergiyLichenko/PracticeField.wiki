@@ -2,13 +2,46 @@
 
   1. [0-1 Knapsack Problem](#1-0-1-knapsack-problem)
   1. [Bursting Balloons to Maximize Value](#2-bursting-balloons-to-maximize-value)
-  1. [Modules](#modules)
-  1. [Controllers](#controllers)
-  1. [Services](#services)
-  1. [Factories](#factories)
-  1. [Data Services](#data-services)
-  1. [Directives](#directives)
-  1. [Resolving Promises](#resolving-promises)
+  1. [Coin Change (count number of ways)](#3-coin-change-count-number-of-ways)
+  1. [Min Number of Coins to Make a Given Value O(n)](#4-min-number-of-coins-to-make-a-given-value)
+  1. [Min Number of Coins to Make a Given Value O(n^2)](#5-min-number-of-coins-to-make-a-given-value)
+  1. [Total Number of Possible Binary Search Trees With N Keys](#6-total-number-of-possible-binary-search-trees-with-n-keys)
+  1. [Count Number of Ways to Reach the N'th Stair](#7-count-number-of-ways-to-reach-the-nth-stair)
+  1. [Cutting a Rod Problem](#8-cutting-a-rod-problem)
+  1. [Egg Dropping Puzzle](#9-egg-dropping-puzzle)
+  1. [Weighted Job Scheduling](#10-weighted-job-scheduling)
+  1. [Kadane's Algorithm - Largest Sum Contiguous Subarray](#11-kadanes-algorithm---largest-sum-contiguous-subarray)
+  1. [Largest Rectangular Area In a Historgram](#12-largest-rectangular-area-in-a-historgram)
+  1. [Longest Common Substring](#13-longest-common-substring)
+  1. [Longest Bitonic Subsequence](#14-longest-bitonic-subsequence)
+  1. [Longest Increasing Subsequence](#15-longest-increasing-subsequence)
+  1. [Longest Palindromic Subsequence](#16-longest-palindromic-subsequence)
+  1. [Matrix Chain Multiplication](#17-matrix-chain-multiplication)
+  1. [Max Profit Buy/Sell With K Transactions](#18-max-profit-buysell-with-k-transactions)
+  1. [Max Size Rectangle With All 1s](#19-max-size-rectangle-with-all-1s)
+  1. [Min Edit Distance](#20-min-edit-distance)
+  1. [Min Cost Path](#21-min-cost-path)
+  1. [String Interleaving Problem](#22-string-interleaving-problem)
+  1. [Optimal Strategy for a Game](#23-optimal-strategy-for-a-game)
+  1. [Box Stacking Problem](#24-box-stacking-problem)
+  1. [Subset Sum Problem](#25-subset-sum-problem)
+  1. [Palindrome Partitioning](#26-palindrome-partitioning)
+  1. [Optimal Binary Search Tree](#27-optimal-binary-search-tree)
+  1. [Max Sum Rectangle in a 2-D Matrix](#28-max-sum-rectangle-in-a-2-d-matrix)
+  1. [Max Sum for Not Adjacent Elements](#29-max-sum-for-not-adjacent-elements)
+  1. [Word Wrap Problem](#30-word-wrap-problem)
+  1. [Wild Card Pattern Matching](#31-wild-card-pattern-matching)
+  1. [Word Break Problem](#32-word-break-problem)
+  1. [Min Number of Jumps to Reach the End](#33-min-number-of-jumps-to-reach-the-end)
+  1. [Max Sum Increasing Subsequence](#34-max-sum-increasing-subsequence)
+  1. [Regular Expression Matching](#35-regular-expression-matching)
+  1. [Longest Bitonic Subsequence](#36-longest-bitonic-subsequence)
+  1. [Longest Common Subsequence](#37-longest-common-subsequence)
+  1. [Max Size Subsquare Matrix With All 1s](#38-max-size-subsquare-matrix-with-all-1s)
+  1. [Total Number of Ways](#39-total-number-of-ways)
+  1. [Max Subsquare Matrix Surrounded by 'X'](#40-max-subsquare-matrix-surrounded-by-x)
+  1. [Range Sum Query in 2D Matrix in O(1) Time](#41-range-sum-query-in-2d-matrix-in-o1-time)
+  1. [Total Number of Possible Binary Trees for a Given N](#42-total-number-of-possible-binary-trees-for-a-given-n)
 
 ##1. 0-1 Knapsack Problem
 
@@ -134,7 +167,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Kadane's%20Algorithm%20-%20Largest%20Sum%20Contiguous%20Subarray.cs)
 
-##12. Largest Rectangular Area In a Historgram
+##12. Largest Rectangular Area in a Historgram
 
 [Problem statement](http://www.geeksforgeeks.org/largest-rectangle-under-histogram/)
 ![grabilla nly360](https://cloud.githubusercontent.com/assets/19876131/23606982/c9e064e0-026b-11e7-9f06-096433321774.png)
@@ -192,7 +225,7 @@ Output:
 ##17. Matrix Chain Multiplication
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-8-matrix-chain-multiplication/)
-![grabilla g15436](https://cloud.githubusercontent.com/assets/19876131/23608051/2287862e-0270-11e7-8a9f-084144b2058c.png)
+![grabilla em5592](https://cloud.githubusercontent.com/assets/19876131/23646330/0de6b560-0319-11e7-9b09-03b60fbfa72d.png)
 
 Output:
 
