@@ -429,3 +429,14 @@ Output:
 ![grabilla em9320](https://cloud.githubusercontent.com/assets/19876131/23644898/356a1ca0-0312-11e7-8262-b347777612c6.png)
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Ways.cs)
+
+##40. Max Subsquare Matrix Surrounded by 'X'
+
+[Problem statement](http://www.geeksforgeeks.org/given-matrix-o-x-find-largest-subsquare-surrounded-x/)
+![grabilla em3004](https://cloud.githubusercontent.com/assets/19876131/23645133/498985c6-0313-11e7-97a4-6363f9e33c05.png)
+
+Output:
+
+![grabilla nly760](https://cloud.githubusercontent.com/assets/19876131/23645142/4faec952-0313-11e7-80a6-9cb9aec33b4c.png)
+
+[Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20Surrounded%20by%20'X'.cs)
