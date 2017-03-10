@@ -11,7 +11,7 @@ Find shortest path beetween vertex 0 and 4
 
 Output
 
-![grabilla g13868](https://cloud.githubusercontent.com/assets/19876131/23653297/b57fd5a2-0334-11e7-8ccb-9849c885c747.png)
+![grabilla p14448](https://cloud.githubusercontent.com/assets/19876131/23785333/eec051d8-056f-11e7-9b13-6613d7390e10.png)
 
 [Click here to view code](../blob/master/src/Graph/Bellman-Ford%20Algorithm%20-%20Single%20Source%20Shortest%20Path.cs)
 
