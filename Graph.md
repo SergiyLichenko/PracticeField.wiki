@@ -29,3 +29,18 @@ Output
 ![grabilla g19112](https://cloud.githubusercontent.com/assets/19876131/23786606/b04c5562-0576-11e7-94e3-a116a13d421c.png)
 
 [Click here to view code](../blob/master/src/Graph/Floyd-Warshall%20Algorithm%20-%20All%20Pairs%20Shortest%20Path.cs)
+
+##3. Travelling Salesman Problem - Held-Karp Algorithm
+[Problem Statement](http://www.geeksforgeeks.org/travelling-salesman-problem-set-1/)
+
+![grabilla g17720](https://cloud.githubusercontent.com/assets/19876131/23831031/37a29b74-0721-11e7-990c-123515dfe0fd.png)
+
+Consider following graph
+
+![graph](https://cloud.githubusercontent.com/assets/19876131/23831035/437e681a-0721-11e7-8d21-1d511fc9bfb4.png)
+
+Output
+
+![grabilla g10236](https://cloud.githubusercontent.com/assets/19876131/23831040/5ffb3e82-0721-11e7-80d3-39e7bd5dfcb2.png)
+
+[Click here to view code](../blob/master/src/Graph/Travelling%20Salesman%20Problem%20-%20Held-Karp%20Algorithm.cs)
