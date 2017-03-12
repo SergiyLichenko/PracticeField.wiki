@@ -64,3 +64,19 @@ Illustration
 <img width="228" alt="graph2" src="https://cloud.githubusercontent.com/assets/19876131/23831141/830c5698-0723-11e7-84a1-2ee9e473a8f8.png">
 
 [Click here to view code](../blob/master/src/Graph/Max%20Flow%20-%20Ford%20Fulkerson%20Algorithm.cs)
+
+##5. Johnson's Algorithm - All Simple Cycles in Directed Graph
+
+[Problem Statement](https://networkx.github.io/documentation/networkx-1.9/reference/generated/networkx.algorithms.cycles.simple_cycles.html)
+
+![grabilla g16492](https://cloud.githubusercontent.com/assets/19876131/23831433/b6b1cf22-0729-11e7-9280-0dcbafdfc8d6.png)
+
+Consider following graph
+
+![1j5io](https://cloud.githubusercontent.com/assets/19876131/23831439/c303b132-0729-11e7-9a2b-d4a33bc4b639.jpg)
+
+Output
+
+![grabilla em9312](https://cloud.githubusercontent.com/assets/19876131/23831444/e394c2a6-0729-11e7-9cac-94445497c043.png)
+
+[Click here to view code](../blob/master/src/Graph/Johnson's%20Algorithm%20-%20All%20Simple%20Cycles%20in%20Directed%20Graph.cs)
