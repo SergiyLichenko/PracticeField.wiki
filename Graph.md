@@ -80,3 +80,15 @@ Output
 ![grabilla em9312](https://cloud.githubusercontent.com/assets/19876131/23831444/e394c2a6-0729-11e7-9cac-94445497c043.png)
 
 [Click here to view code](../blob/master/src/Graph/Johnson's%20Algorithm%20-%20All%20Simple%20Cycles%20in%20Directed%20Graph.cs)
+
+##6. Kosaraju's Algorithm - All Strongly Connected Components
+
+[Problem Statement](http://www.geeksforgeeks.org/strongly-connected-components/)
+
+![grabilla g10952](https://cloud.githubusercontent.com/assets/19876131/23831489/41c61234-072b-11e7-8d2e-2fe6a1aefb85.png)
+
+Output
+
+![grabilla em5244](https://cloud.githubusercontent.com/assets/19876131/23831522/cdf851fe-072b-11e7-89a6-6b52ba840b82.png)
+
+[Click here to view code](../blob/master/src/Graph/Kosaraju's%20Algorithm%20-%20All%20Strongly%20Connected%20Components.cs)
