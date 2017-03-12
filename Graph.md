@@ -44,3 +44,23 @@ Output
 ![grabilla g10236](https://cloud.githubusercontent.com/assets/19876131/23831040/5ffb3e82-0721-11e7-80d3-39e7bd5dfcb2.png)
 
 [Click here to view code](../blob/master/src/Graph/Travelling%20Salesman%20Problem%20-%20Held-Karp%20Algorithm.cs)
+
+##4. Max Flow - Ford Fulkerson Algorithm
+
+[Problem Statement](http://www.geeksforgeeks.org/ford-fulkerson-algorithm-for-maximum-flow-problem/)
+
+![grabilla g16904](https://cloud.githubusercontent.com/assets/19876131/23831118/2ef049c0-0723-11e7-84b6-64a217dd701f.png)
+
+Consider following graph
+
+<img width="197" alt="graph1" src="https://cloud.githubusercontent.com/assets/19876131/23831128/56a8eefe-0723-11e7-9a16-eb8be4fd7218.png">
+
+Output
+
+![grabilla g11272](https://cloud.githubusercontent.com/assets/19876131/23831133/6a98e586-0723-11e7-86fb-395a0040fbb4.png)
+
+Illustration
+
+<img width="228" alt="graph2" src="https://cloud.githubusercontent.com/assets/19876131/23831141/830c5698-0723-11e7-84a1-2ee9e473a8f8.png">
+
+[Click here to view code](../blob/master/src/Graph/Max%20Flow%20-%20Ford%20Fulkerson%20Algorithm.cs)
