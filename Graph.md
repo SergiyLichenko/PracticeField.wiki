@@ -85,7 +85,7 @@ Output
 
 [Problem Statement](http://www.geeksforgeeks.org/strongly-connected-components/)
 
-![grabilla g10952](https://cloud.githubusercontent.com/assets/19876131/23831489/41c61234-072b-11e7-8d2e-2fe6a1aefb85.png)
+![grabilla g20212](https://cloud.githubusercontent.com/assets/19876131/23831544/497b4624-072c-11e7-80a9-4df9237fcffe.png)
 
 Output
 
