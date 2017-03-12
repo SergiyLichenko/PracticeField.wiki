@@ -69,7 +69,7 @@ Illustration
 
 [Problem Statement](https://networkx.github.io/documentation/networkx-1.9/reference/generated/networkx.algorithms.cycles.simple_cycles.html)
 
-![grabilla g16492](https://cloud.githubusercontent.com/assets/19876131/23831433/b6b1cf22-0729-11e7-9280-0dcbafdfc8d6.png)
+![grabilla g10320](https://cloud.githubusercontent.com/assets/19876131/23831459/50a022c8-072a-11e7-8cca-26072ad1aeb0.png)
 
 Consider following graph
 
