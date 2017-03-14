@@ -92,3 +92,19 @@ Output
 ![grabilla em5244](https://cloud.githubusercontent.com/assets/19876131/23831522/cdf851fe-072b-11e7-89a6-6b52ba840b82.png)
 
 [Click here to view code](../blob/master/src/Graph/Kosaraju's%20Algorithm%20-%20All%20Strongly%20Connected%20Components.cs)
+
+## 7. Topological Sorting
+
+[Problem Statement](http://www.geeksforgeeks.org/topological-sorting/)
+
+![grabilla ya2268](https://cloud.githubusercontent.com/assets/19876131/23896269/6dc32f66-08b1-11e7-8d95-e509a2de5292.png)
+
+Consider following graph
+
+<img width="283" alt="topological sort" src="https://cloud.githubusercontent.com/assets/19876131/23896289/83cd12cc-08b1-11e7-8f96-75970f45d4fc.png">
+
+Output
+
+![grabilla g13100](https://cloud.githubusercontent.com/assets/19876131/23896451/2080724e-08b2-11e7-9d52-08cf5a29f49a.png)
+
+[Click here to view code](../blob/master/src/Graph/Topological%20Sorting.cs)
