@@ -1,4 +1,4 @@
-##1. Bellman-Ford Algorithm - Single Source Shortest Path
+## 1. Bellman-Ford Algorithm - Single Source Shortest Path
 [Problem Statement](http://www.geeksforgeeks.org/dynamic-programming-set-23-bellman-ford-algorithm/)
 
 ![grabilla ya7916](https://cloud.githubusercontent.com/assets/19876131/23653049/c86afc9c-0333-11e7-8151-0cd82f6212b0.png)
