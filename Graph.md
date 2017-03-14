@@ -15,7 +15,7 @@ Output
 
 [Click here to view code](../blob/master/src/Graph/Bellman-Ford%20Algorithm%20-%20Single%20Source%20Shortest%20Path.cs)
 
-##2. Floyd-Warshall Algorithm - All Pairs Shortest Path
+## 2. Floyd-Warshall Algorithm - All Pairs Shortest Path
 [Problem Statement](http://www.geeksforgeeks.org/dynamic-programming-set-16-floyd-warshall-algorithm/)
 
 ![grabilla em1152](https://cloud.githubusercontent.com/assets/19876131/23786653/f7d65bf8-0576-11e7-8ae0-8a6980175186.png)
@@ -30,7 +30,7 @@ Output
 
 [Click here to view code](../blob/master/src/Graph/Floyd-Warshall%20Algorithm%20-%20All%20Pairs%20Shortest%20Path.cs)
 
-##3. Travelling Salesman Problem - Held-Karp Algorithm
+## 3. Travelling Salesman Problem - Held-Karp Algorithm
 [Problem Statement](http://www.geeksforgeeks.org/travelling-salesman-problem-set-1/)
 
 ![grabilla g17720](https://cloud.githubusercontent.com/assets/19876131/23831031/37a29b74-0721-11e7-990c-123515dfe0fd.png)
@@ -45,7 +45,7 @@ Output
 
 [Click here to view code](../blob/master/src/Graph/Travelling%20Salesman%20Problem%20-%20Held-Karp%20Algorithm.cs)
 
-##4. Max Flow - Ford Fulkerson Algorithm
+## 4. Max Flow - Ford Fulkerson Algorithm
 
 [Problem Statement](http://www.geeksforgeeks.org/ford-fulkerson-algorithm-for-maximum-flow-problem/)
 
@@ -65,7 +65,7 @@ Illustration
 
 [Click here to view code](../blob/master/src/Graph/Max%20Flow%20-%20Ford%20Fulkerson%20Algorithm.cs)
 
-##5. Johnson's Algorithm - All Simple Cycles in Directed Graph
+## 5. Johnson's Algorithm - All Simple Cycles in Directed Graph
 
 [Problem Statement](https://networkx.github.io/documentation/networkx-1.9/reference/generated/networkx.algorithms.cycles.simple_cycles.html)
 
@@ -81,7 +81,7 @@ Output
 
 [Click here to view code](../blob/master/src/Graph/Johnson's%20Algorithm%20-%20All%20Simple%20Cycles%20in%20Directed%20Graph.cs)
 
-##6. Kosaraju's Algorithm - All Strongly Connected Components
+## 6. Kosaraju's Algorithm - All Strongly Connected Components
 
 [Problem Statement](http://www.geeksforgeeks.org/strongly-connected-components/)
 
