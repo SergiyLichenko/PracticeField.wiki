@@ -43,7 +43,7 @@
   1. [Range Sum Query in 2D Matrix in O(1) Time](#41-range-sum-query-in-2d-matrix-in-o1-time)
   1. [Total Number of Possible Binary Trees for a Given N](#42-total-number-of-possible-binary-trees-for-a-given-n)
 
-##1. 0-1 Knapsack Problem
+## 1. 0-1 Knapsack Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-10-0-1-knapsack-problem/)
 ![grabilla g16892](https://cloud.githubusercontent.com/assets/19876131/23599028/11f4c9c6-0247-11e7-92c7-36777597e7b5.png)
@@ -54,7 +54,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/0%201%20Knapsack%20Problem.cs)
 
-##2. Bursting Balloons to Maximize Value
+## 2. Bursting Balloons to Maximize Value
 
 [Problem statement](https://leetcode.com/problems/burst-balloons/?tab=Description)
 ![grabilla h12352](https://cloud.githubusercontent.com/assets/19876131/23599366/45bc6d16-0249-11e7-9b2b-658b90017157.png)
@@ -65,7 +65,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Bursting%20Ballons%20to%20Maximize%20Value.cs)
 
-##3. Coin Change (count number of ways)
+## 3. Coin Change (count number of ways)
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-7-coin-change/)
 ![grabilla em6652](https://cloud.githubusercontent.com/assets/19876131/23599507/3a74e90a-024a-11e7-8760-4462e9a1fc44.png)
@@ -76,7 +76,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Coin%20Change%20(count%20number%20of%20ways).cs)
 
-##4. Min Number of Coins to Make a Given Value 
+## 4. Min Number of Coins to Make a Given Value 
 O(n) space solution
 
 [Problem statement](http://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/)
@@ -89,7 +89,7 @@ Output:
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n)%20space%20solution).cs)
 
 
-##5. Min Number of Coins to Make a Given Value 
+## 5. Min Number of Coins to Make a Given Value 
 O(n^2) space solution
 
 [Problem statement](http://www.geeksforgeeks.org/find-minimum-number-of-coins-that-make-a-change/)
@@ -101,7 +101,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Coins%20to%20Make%20a%20Given%20Value%20(O(n%5E2)%20space%20solution).cs)
 
-##6. Total Number of Possible Binary Search Trees With N Keys
+## 6. Total Number of Possible Binary Search Trees With N Keys
 
 [Problem statement](http://www.geeksforgeeks.org/g-fact-18/)
 ![grabilla g14032](https://cloud.githubusercontent.com/assets/19876131/23600313/bc0bcd04-024e-11e7-921c-2e793758e7fd.png)
@@ -112,7 +112,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Possible%20Binary%20Search%20Trees%20With%20N%20Keys.cs)
 
-##7. Count Number of Ways to Reach the N'th Stair
+## 7. Count Number of Ways to Reach the N'th Stair
 
 [Problem statement](http://www.geeksforgeeks.org/count-ways-reach-nth-stair/)
 ![grabilla g15220](https://cloud.githubusercontent.com/assets/19876131/23600628/255339f4-0250-11e7-94d2-0f89e25140d2.png)
@@ -123,7 +123,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Count%20Number%20of%20Ways%20to%20Reach%20the%20N'th%20Stair.cs)
 
-##8. Cutting a Rod Problem
+## 8. Cutting a Rod Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-13-cutting-a-rod/)
 ![grabilla g16480](https://cloud.githubusercontent.com/assets/19876131/23600683/725c16b2-0250-11e7-9ae2-5402de72ba95.png)
@@ -134,7 +134,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Cutting%20a%20Rod%20Problem.cs)
 
-##9. Egg Dropping Puzzle
+## 9. Egg Dropping Puzzle
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-11-egg-dropping-puzzle/)
 ![grabilla g10380](https://cloud.githubusercontent.com/assets/19876131/23600857/4c31a8c0-0251-11e7-85a0-2190d738146a.png)
@@ -145,7 +145,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Egg%20Dropping%20Puzzle.cs)
 
-##10. Weighted Job Scheduling
+## 10. Weighted Job Scheduling
 
 [Problem statement](http://www.geeksforgeeks.org/weighted-job-scheduling/)
 ![grabilla em7212](https://cloud.githubusercontent.com/assets/19876131/23601092/60ace250-0252-11e7-9ab3-56118ae96633.png)
@@ -156,7 +156,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Weighted%20Job%20Scheduling.cs)
 
-##11. Kadane's Algorithm - Largest Sum Contiguous Subarray
+## 11. Kadane's Algorithm - Largest Sum Contiguous Subarray
 
 [Problem statement](http://www.geeksforgeeks.org/largest-sum-contiguous-subarray/)
 ![grabilla ya8044](https://cloud.githubusercontent.com/assets/19876131/23606805/fb722094-026a-11e7-9c24-a473407275cd.png)
@@ -167,7 +167,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Kadane's%20Algorithm%20-%20Largest%20Sum%20Contiguous%20Subarray.cs)
 
-##12. Largest Rectangular Area in a Historgram
+## 12. Largest Rectangular Area in a Historgram
 
 [Problem statement](http://www.geeksforgeeks.org/largest-rectangle-under-histogram/)
 ![grabilla nly360](https://cloud.githubusercontent.com/assets/19876131/23606982/c9e064e0-026b-11e7-9f06-096433321774.png)
@@ -178,7 +178,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Largest%20Rectangular%20Area%20in%20a%20Histogram.cs)
 
-##13. Longest Common Substring
+## 13. Longest Common Substring
 
 [Problem statement](http://www.geeksforgeeks.org/longest-common-substring/)
 ![grabilla g12636](https://cloud.githubusercontent.com/assets/19876131/23607215/b0319b26-026c-11e7-91b9-e2f6caafef07.png)
@@ -189,7 +189,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Substring.cs)
 
-##14. Longest Bitonic Subsequence
+## 14. Longest Bitonic Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
 ![grabilla g10500](https://cloud.githubusercontent.com/assets/19876131/23607628/42a5e678-026e-11e7-9258-71bb65dbc6af.png)
@@ -200,7 +200,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
 
-##15. Longest Increasing Subsequence
+## 15. Longest Increasing Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-3-longest-increasing-subsequence/)
 ![grabilla g10396](https://cloud.githubusercontent.com/assets/19876131/23607775/e1f9dc2a-026e-11e7-9dcc-bcb3d079dcfc.png)
@@ -211,7 +211,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Increasing%20Subsequence.cs)
 
-##16. Longest Palindromic Subsequence
+## 16. Longest Palindromic Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-12-longest-palindromic-subsequence/)
 ![grabilla g10548](https://cloud.githubusercontent.com/assets/19876131/23607935/960cac7e-026f-11e7-8ad7-afd71f3ce1cb.png)
@@ -222,7 +222,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Palindromic%20Subsequence.cs)
 
-##17. Matrix Chain Multiplication
+## 17. Matrix Chain Multiplication
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-8-matrix-chain-multiplication/)
 ![grabilla em5592](https://cloud.githubusercontent.com/assets/19876131/23646330/0de6b560-0319-11e7-9b09-03b60fbfa72d.png)
@@ -233,7 +233,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Matrix%20Chain%20Multiplication.cs)
 
-##18. Max Profit Buy/Sell With K Transactions
+## 18. Max Profit Buy/Sell With K Transactions
 
 [Problem statement](http://www.geeksforgeeks.org/maximum-profit-by-buying-and-selling-a-share-at-most-k-times/)
 ![grabilla g13516](https://cloud.githubusercontent.com/assets/19876131/23608162/bd7e730e-0270-11e7-96a4-93a67ffb71c7.png)
@@ -244,7 +244,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Profit%20Buy-Sell%20With%20K%20Transactions.cs)
 
-##19. Max Size Rectangle With All 1s
+## 19. Max Size Rectangle With All 1s
 
 [Problem statement](http://www.geeksforgeeks.org/maximum-size-rectangle-binary-sub-matrix-1s/)
 ![grabilla em8536](https://cloud.githubusercontent.com/assets/19876131/23644559/8cb896fa-0310-11e7-857c-5666722d48b2.png)
@@ -255,7 +255,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Size%20Rectangle%20With%20All%201s.cs)
 
-##20. Min Edit Distance
+## 20. Min Edit Distance
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-5-edit-distance/)
 ![grabilla g18600](https://cloud.githubusercontent.com/assets/19876131/23608455/188ec982-0272-11e7-8066-33c1bca90b67.png)
@@ -266,7 +266,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Edit%20Distance.cs)
 
-##21. Min Cost Path
+## 21. Min Cost Path
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-6-min-cost-path/)
 ![grabilla ya8924](https://cloud.githubusercontent.com/assets/19876131/23608615/dc1432a2-0272-11e7-957c-035c39b3dd4b.png)
@@ -277,7 +277,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Cost%20Path.cs)
 
-##22. String Interleaving Problem
+## 22. String Interleaving Problem
 
 [Problem statement](http://www.geeksforgeeks.org/check-whether-a-given-string-is-an-interleaving-of-two-other-given-strings-set-2/)
 ![grabilla g14824](https://cloud.githubusercontent.com/assets/19876131/23608796/b7980510-0273-11e7-99dc-0c3dede9bd93.png)
@@ -288,7 +288,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/String%20Interleaving%20Problem.cs)
 
-##23. Optimal Strategy for a Game
+## 23. Optimal Strategy for a Game
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-31-optimal-strategy-for-a-game/)
 ![grabilla em6816](https://cloud.githubusercontent.com/assets/19876131/23608994/960d7cf8-0274-11e7-9591-b022af9abd19.png)
@@ -299,7 +299,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Strategy%20for%20a%20Game.cs)
 
-##24. Box Stacking Problem
+## 24. Box Stacking Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-21-box-stacking-problem/)
 ![grabilla p15272](https://cloud.githubusercontent.com/assets/19876131/23622833/d5900678-02a8-11e7-8ba3-1caa32a9de4b.png)
@@ -310,7 +310,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Box%20Stacking%20Problem.cs)
 
-##25. Subset Sum Problem
+## 25. Subset Sum Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-subset-sum-problem/)
 ![grabilla g11480](https://cloud.githubusercontent.com/assets/19876131/23623002/8096e71c-02a9-11e7-8685-c10c925936a6.png)
@@ -321,7 +321,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Subset%20Sum%20Problem.cs)
 
-##26. Palindrome Partitioning
+## 26. Palindrome Partitioning
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-17-palindrome-partitioning/)
 ![grabilla h11968](https://cloud.githubusercontent.com/assets/19876131/23623235/f9756d20-02a9-11e7-86ea-2a47b4e9f723.png)
@@ -332,7 +332,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Palindrome%20Partitioning.cs)
 
-##27. Optimal Binary Search Tree
+## 27. Optimal Binary Search Tree
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-24-optimal-binary-search-tree/)
 ![grabilla h17516](https://cloud.githubusercontent.com/assets/19876131/23623364/71280fee-02aa-11e7-8403-d0ed26b809a6.png)
@@ -343,7 +343,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Optimal%20Binary%20Search%20Tree.cs)
 
-##28. Max Sum Rectangle in a 2-D Matrix
+## 28. Max Sum Rectangle in a 2-D Matrix
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-27-max-sum-rectangle-in-a-2d-matrix/)
 ![grabilla g10368](https://cloud.githubusercontent.com/assets/19876131/23623769/ea622678-02ab-11e7-92ae-965315241249.png)
@@ -354,7 +354,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Rectangle%20in%20a%202-D%20Matrix.cs)
 
-##29. Max Sum for Not Adjacent Elements
+## 29. Max Sum for Not Adjacent Elements
 
 [Problem statement](http://www.geeksforgeeks.org/maximum-sum-such-that-no-two-elements-are-adjacent/)
 ![grabilla em5572](https://cloud.githubusercontent.com/assets/19876131/23623876/5a1a227c-02ac-11e7-8dce-1da873eb4875.png)
@@ -365,7 +365,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20for%20Not%20Adjacent%20Elements.cs)
 
-##30. Word Wrap Problem
+## 30. Word Wrap Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-18-word-wrap/)
 ![grabilla g10904](https://cloud.githubusercontent.com/assets/19876131/23624059/082d49ca-02ad-11e7-874e-7ae19a35a185.png)
@@ -376,7 +376,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Wrap%20Problem.cs)
 
-##31. Wild Card Pattern Matching
+## 31. Wild Card Pattern Matching
 
 [Problem statement](http://www.geeksforgeeks.org/wildcard-pattern-matching/)
 ![grabilla p12244](https://cloud.githubusercontent.com/assets/19876131/23624167/7b0adcc8-02ad-11e7-9649-fa913b9c4708.png)
@@ -387,7 +387,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Wild%20Card%20Pattern%20Matching.cs)
 
-##32. Word Break Problem
+## 32. Word Break Problem
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-32-word-break-problem/)
 ![grabilla g12768](https://cloud.githubusercontent.com/assets/19876131/23624384/2c1d8b3c-02ae-11e7-9ac0-92fc29d44d5c.png)
@@ -398,7 +398,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Word%20Break%20Problem.cs)
 
-##33. Min Number of Jumps to Reach the End
+## 33. Min Number of Jumps to Reach the End
 
 [Problem statement](https://leetcode.com/problems/jump-game-ii/?tab=Description)
 ![grabilla p13448](https://cloud.githubusercontent.com/assets/19876131/23624528/aa1d3c76-02ae-11e7-9133-fd57e5865d30.png)
@@ -409,7 +409,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Min%20Number%20of%20Jumps%20to%20Reach%20the%20End.cs)
 
-##34. Max Sum Increasing Subsequence
+## 34. Max Sum Increasing Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-14-maximum-sum-increasing-subsequence/)
 ![grabilla p14160](https://cloud.githubusercontent.com/assets/19876131/23643586/68869a66-030b-11e7-9012-adc06951edc2.png)
@@ -420,7 +420,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Sum%20Increasing%20Subsequence.cs)
 
-##35. Regular Expression Matching
+## 35. Regular Expression Matching
 
 [Problem statement](https://leetcode.com/problems/regular-expression-matching/?tab=Description)
 ![grabilla h11408](https://cloud.githubusercontent.com/assets/19876131/23643741/3aa94d54-030c-11e7-99ae-88b391425118.png)
@@ -431,7 +431,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Regular%20Expression%20Matching.cs)
 
-##36. Longest Bitonic Subsequence
+## 36. Longest Bitonic Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-15-longest-bitonic-subsequence/)
 ![grabilla em6700](https://cloud.githubusercontent.com/assets/19876131/23643925/6ea94c16-030d-11e7-985f-1493e3d25a2b.png)
@@ -442,7 +442,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Bitonic%20Subsequence.cs)
 
-##37. Longest Common Subsequence
+## 37. Longest Common Subsequence
 
 [Problem statement](http://www.geeksforgeeks.org/dynamic-programming-set-4-longest-common-subsequence/)
 ![grabilla h12564](https://cloud.githubusercontent.com/assets/19876131/23644128/467b59ae-030e-11e7-82b7-65e1276b467a.png)
@@ -453,7 +453,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Longest%20Common%20Subsequence.cs)
 
-##38. Max Size Subsquare Matrix With All 1s
+## 38. Max Size Subsquare Matrix With All 1s
 
 [Problem statement](http://www.geeksforgeeks.org/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/)
 ![grabilla em9500](https://cloud.githubusercontent.com/assets/19876131/23644638/ed7b3524-0310-11e7-95e3-c0e349870c3a.png)
@@ -464,7 +464,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20With%20All%201s.cs)
 
-##39. Total Number of Ways
+## 39. Total Number of Ways
 
 [Problem statement](http://algorithms.tutorialhorizon.com/dynamic-programming-count-all-paths-from-top-left-to-bottom-right-of-a-mxn-matrix/)
 ![grabilla g11412](https://cloud.githubusercontent.com/assets/19876131/23644897/30272c60-0312-11e7-8655-aee3104cacea.png)
@@ -475,7 +475,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Total%20Number%20of%20Ways.cs)
 
-##40. Max Subsquare Matrix Surrounded by 'X'
+## 40. Max Subsquare Matrix Surrounded by 'X'
 
 [Problem statement](http://www.geeksforgeeks.org/given-matrix-o-x-find-largest-subsquare-surrounded-x/)
 ![grabilla em3004](https://cloud.githubusercontent.com/assets/19876131/23645133/498985c6-0313-11e7-97a4-6363f9e33c05.png)
@@ -486,7 +486,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Max%20Subsquare%20Matrix%20Surrounded%20by%20'X'.cs)
 
-##41. Range Sum Query in 2D Matrix in O(1) Time
+## 41. Range Sum Query in 2D Matrix in O(1) Time
 
 [Problem statement](https://leetcode.com/problems/range-sum-query-2d-immutable/?tab=Description)
 ![grabilla g15312](https://cloud.githubusercontent.com/assets/19876131/23645384/71574088-0314-11e7-96f1-a902bcb4a62d.png)
@@ -497,7 +497,7 @@ Output:
 
 [Click here to view code](../blob/master/src/DynamicProgramming/Range%20Sum%20Query%20in%202D%20Matrix%20in%20O(1)%20Time.cs)
 
-##42. Total Number of Possible Binary Trees for a Given N
+## 42. Total Number of Possible Binary Trees for a Given N
 
 [Problem statement](http://quiz.geeksforgeeks.org/enumeration-of-binary-trees/)
 ![grabilla g15708](https://cloud.githubusercontent.com/assets/19876131/23645789/796acd1a-0316-11e7-9d6a-5bfdc7f88988.png)
